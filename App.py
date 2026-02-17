@@ -11,9 +11,7 @@ st.set_page_config(page_title="Analyse USAD Drépanocytose", layout="wide")
 st.sidebar.title("Navigation")
 page = st.sidebar.radio("Aller à :", [
     "A Propos",
-    "Analyse exploratoire", 
     "Prédiction",
-    "Tableau de bord"
 ])
 
 # ============================
@@ -22,19 +20,15 @@ page = st.sidebar.radio("Aller à :", [
 if page == "A Propos":
     # --- Titre réduit et centré ---
     st.markdown(
-        "<h2 style='text-align: center; color: black;'>Analyse et prédiction de l’évolution des urgences drépanocytaires chez les enfants</h2>",
+        "<h2 style='text-align: center; color: black;'>Prédiction de l'évolution de l'état de santé des patients admis aux urgences</h2>",
         unsafe_allow_html=True
     )
     
     st.markdown("""
-    Ce projet a pour objectif d’analyser les urgences drépanocytaires, 
-    d’identifier leurs caractéristiques cliniques, biologiques et temporelles, 
-    et de prédire leur évolution à l’aide de méthodes d’intelligence artificielle.
-    
-    **Points clés du projet :**
-    - Analyse descriptive (socio-démographique, clinique, temporelle et biologique)
-    - Classification supervisée pour prédire l’évolution 
-    - Déploiement d’un outil interactif permettant aux médecins de visualiser et d’exploiter les résultats
+    Ce projet vise à prédire l’évolution des urgences drépanocytaires grâce à des méthodes d'intelligence artificielle.
+    - Mise en place d’un outil interactif permettant aux médecins de visualiser et d’exploiter facilement les résultats
+    **Pour utiliser la prédiction :**
+    Cliquez sur le menu de navigation à gauche sur **Prédiction** pour accéder à l’outil et entrer les informations du patient.
     """)
 
     # --- Image centrée et large ---
@@ -48,20 +42,9 @@ if page == "A Propos":
         )
 
 # ============================
-# Analyse exploratoire
-# ============================
-elif page == "Analyse exploratoire":
-    eda.show_eda()
-
-
-# ============================
 # Déploiement du modèle
 # ============================
 elif page == "Prédiction":
     deployment.show_deployment()
 
-# ============================
-# Tableau de bord
-# ============================
-elif page == "Tableau de bord":
-    tableau_de_bord.show_dashboard()
+
