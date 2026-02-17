@@ -1,7 +1,7 @@
 # app.py
 import streamlit as st
 from PIL import Image
-import eda, deployment, tableau_de_bord
+import deployment
 
 st.set_page_config(page_title="Analyse USAD Drépanocytose", layout="wide")
 
