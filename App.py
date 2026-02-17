@@ -27,8 +27,8 @@ if page == "A Propos":
     st.markdown("""
     Ce projet vise à prédire l’évolution des urgences drépanocytaires grâce à des méthodes d'intelligence artificielle.
     - Mise en place d’un outil interactif permettant aux médecins de visualiser et d’exploiter facilement les résultats
-    **Pour utiliser la prédiction :**
-    Cliquez sur le menu de navigation à gauche sur **Prédiction** pour accéder à l’outil et entrer les informations du patient.
+    - **Pour utiliser la prédiction :**
+    - Cliquez sur le menu de navigation à gauche sur **Prédiction** pour accéder à l’outil et entrer les informations du patient.
     """)
 
     # --- Image centrée et large ---
